@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#4a90e2" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="RegApp" />
+    <meta name="description" content=" registration form PWA" />
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/man.PNG" />
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/man.PNG" />
+    <link rel="apple-touch-icon" href="assets/man.PNG" />
+    <link rel="manifest" href="manifest.json" />
+    <link rel="stylesheet" href="./style.css" />
+    <script src="validation.js"></script>
+    <script src="utils.js"></script>
+    <script src="pwa-install.js"></script>
+    <title>register</title>
+  </head>
+  <body>
+    <button id="install-button" class="install-button">Install App</button>
+
+    <form id="registrationForm" action="welcome.html" method="get">
+      <label for="usernameTxt">User Name</label>
+      <input type="text" id="usernameTxt" name="usernameTxt" /><br />
+      <div class="usernameError">Invalid user name</div>
+      <label for="userAge">User Age</label>
+      <input type="text" id="userAge" name="userAge" /><br />
+      <div class="userAgeError">Invalid user Age</div>
+      <label for="userPhone">Enter Phone Number</label
+      ><input type="tel" name="userPhone" id="userPhone" />
+      <div class="userPhoneError">Invalid user phone</div>
+      <div>
+        <img src="./assets/man.PNG" alt="" /><input
+          type="radio"
+          name="gender"
+          value="male"
+        />
+        <img src="./assets/girl.PNG" alt="" /><input
+          type="radio"
+          name="gender"
+          value="female"
+        />
+        <div class="genderError" style="display: none; color: red">
+          Please select a gender
+        </div>
+      </div>
+      <div>
+        <label for="userColor">Select your favourite color</label>
+        <select name="userColor" id="userColor">
+          <option value="red">red</option>
+          <option value="green">green</option>
+          <option value="blue">blue</option>
+        </select>
+      </div>
+
+      <div>
+        <input type="submit" value="Register" />
+        <input type="reset" value="cancel" />
+      </div>
+    </form>
+  </body>
+</html>

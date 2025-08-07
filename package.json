@@ -1,0 +1,24 @@
+{
+  "name": "registration-pwa",
+  "version": "1.0.0",
+  "description": "A simple Progressive Web App registration form",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server . -p 8080 -c-1",
+    "build": "npm install http-server -g && npm run start",
+    "deploy": "npm run build && git add . && git commit -m 'deploy' && git push"
+  },
+  "keywords": [
+    "pwa",
+    "registration",
+    "progressive-web-app",
+    "html",
+    "css",
+    "javascript"
+  ],
+  "author": "Ahmed Selim",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
