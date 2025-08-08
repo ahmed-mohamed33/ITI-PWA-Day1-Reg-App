@@ -32,3 +32,58 @@ input {
   cursor: pointer;
   z-index: 1000;
 }
+nav {
+  text-align: center;
+  margin: 10px;
+}
+.genderError {
+  display: none;
+  color: red;
+}
+
+#connection-status {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: 10px;
+  text-align: center;
+  font-weight: bold;
+  color: #fff;
+  display: none;
+  z-index: 1001;
+}
+#connection-status.is-visible {
+  display: block;
+}
+#connection-status.offline {
+  background: #d9534f;
+}
+#connection-status.online {
+  background: #5cb85c;
+}
+
+.install-button.show {
+  display: block;
+}
+
+.quotes-container {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 10px;
+}
+.quote-card {
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 12px;
+  margin-bottom: 10px;
+  background: #fafafa;
+}
+.quote-text {
+  margin: 0 0 8px;
+  font-size: 16px;
+}
+.quote-meta {
+  color: #555;
+  font-size: 14px;
+}
